@@ -1,6 +1,10 @@
 # Nova Blaster Website
 
-Public marketing and legal pages for Nova Blaster — App Store **Support URL** and **Privacy Policy URL**, hosted on [Vercel](https://vercel.com).
+Legacy host for the released Nova Blaster 1.0 listing. Public pages redirect to the Nova Shooter site at `https://novashooter-website.vercel.app`. `/api/support` stays on this project so existing mail secrets keep working.
+
+```bash
+npm test
+```
 
 ## Support form
 

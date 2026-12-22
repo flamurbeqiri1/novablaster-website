@@ -1,0 +1,24 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://novashooter-website.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "https://novashooter-website.vercel.app/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/support",
+      "destination": "https://novashooter-website.vercel.app/support",
+      "permanent": true
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "https://novashooter-website.vercel.app/$1",
+      "permanent": true
+    }
+  ]
+}
